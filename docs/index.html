@@ -77,8 +77,24 @@ section{padding-block:clamp(36px,5vw,72px)}
 .band{background:var(--cafe);color:#efe3cf}
 .band h2{color:#fff}
 .band .lead{color:#cbb99f}
-.looks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.looks img{border-radius:18px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.looks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:260px;gap:14px}
+.looks img{border-radius:18px;object-fit:cover;width:100%;height:100%}
+.looks img:nth-child(1){grid-column:span 2;grid-row:span 2}
+.dt-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:24px}
+.dt-head .lead{margin:0}
+.dt{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:16px}
+.dt figure{margin:0;position:relative;border-radius:22px;overflow:hidden;background:#e9e1d4}
+.dt img{width:100%;height:100%;object-fit:cover;display:block}
+.dt .d1{grid-row:span 2}
+.dt .d4{grid-column:span 2}
+.dt figcaption{position:absolute;left:14px;bottom:14px;right:14px;max-width:340px;background:rgba(255,253,249,.94);border-radius:16px;padding:12px 16px;font-size:14px;color:var(--soft)}
+.dt figcaption b{display:block;font:600 17px Cinzel,serif;color:var(--ink);margin-bottom:2px}
+.qs{background:linear-gradient(160deg,#fbfaf8 0%,#efece8 55%,#f7f5f2 100%);border-top:1px solid var(--line)}
+.qs-in{max-width:860px;text-align:center;padding-block:clamp(56px,8vw,110px)}
+.qs-k{font:400 clamp(30px,3.6vw,46px)/1 Cinzel,serif;color:var(--ink)}
+.qs h2{font:400 clamp(64px,9vw,120px)/1 Cinzel,serif;margin:0 0 28px;letter-spacing:.02em}
+.qs p{font:400 clamp(16px,1.6vw,20px)/1.75 Cinzel,serif;color:#3a332c;margin:0 auto 34px;max-width:46em}
+.qs img{width:150px;margin:0 auto}
 footer{background:#1d1511;color:#cbb99f;font-size:14px}
 footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px;padding-block:44px}
 footer img{height:54px;width:auto;margin-bottom:12px}
@@ -98,7 +114,7 @@ dialog::backdrop{background:rgba(30,22,16,.55)}
 .close{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,253,249,.9);font-size:22px;cursor:pointer}
 .wa{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#1f9d55;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
 @media(max-width:900px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.trust{grid-template-columns:repeat(2,minmax(0,1fr))}nav{display:none}}
-@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.prod .in{padding:12px}.prod .desc{display:none}.prod h3{font-size:15px}.prod .btn{padding:0 10px;font-size:12px}.hero,.split,.dlg{grid-template-columns:minmax(0,1fr)}.hero figure{order:-1}.looks{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.dt-head{grid-template-columns:minmax(0,1fr)}.dt{grid-template-columns:1fr 1fr;grid-template-rows:230px 230px 230px}.dt .d1{grid-row:span 1;grid-column:span 2}.dt .d4{grid-column:span 2}.looks{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:200px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.prod .in{padding:12px}.prod .desc{display:none}.prod h3{font-size:15px}.prod .btn{padding:0 10px;font-size:12px}.hero,.split,.dlg{grid-template-columns:minmax(0,1fr)}.hero figure{order:-1}.looks{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>[hidden]{display:none!important}</style>
 </head>
@@ -108,7 +124,7 @@ dialog::backdrop{background:rgba(30,22,16,.55)}
 <div class="bar">Cupom <b>ANALU5</b>: frete grátis ou 5% OFF na 1ª compra · Enviamos para todo Brasil</div>
 <header><div class="wrap">
   <a href="#topo" aria-label="Analu Vibes, início"><img src="img/logo.png" alt="Analu Vibes"></a>
-  <nav><a href="#colecao">Coleção Aura</a><a href="#produtos">Produtos</a><a href="#energy">Macaquinho Energy</a><a href="#contato">Contato</a></nav>
+  <nav><a href="#produtos">Coleção Aura</a><a href="#detalhes">Detalhes</a><a href="#energy">Macaquinho Energy</a><a href="#quem-somos">Quem somos</a><a href="#contato">Contato</a></nav>
   <a class="btn ghost" id="headWa" target="_blank" rel="noopener">Comprar</a>
 </div></header>
 
@@ -130,16 +146,24 @@ dialog::backdrop{background:rgba(30,22,16,.55)}
   <div><b>Cupom ANALU5</b><span>Frete grátis ou 5% OFF na 1ª compra</span></div>
 </div>
 
-<section id="colecao" class="wrap">
-  <h2>Compre por peça</h2>
-  <p class="lead">Quatro modelos, várias cores, um jeito de vestir.</p>
-  <div class="cats" id="cats"></div>
-</section>
-
 <section id="produtos" class="wrap">
-  <h2>Coleção Aura</h2>
+  <div class="tag">Coleção Aura</div>
+  <h2>Do treino ao dia a dia</h2>
   <p class="lead">Toque na peça para ver as fotos e escolher a cor.</p>
   <div class="grid" id="grid"></div>
+</section>
+
+<section id="detalhes" class="wrap">
+  <div class="dt-head">
+    <h2>O cuidado está nos detalhes</h2>
+    <p class="lead">O que você só percebe de perto, e é o que faz a peça ser Analu Vibes.</p>
+  </div>
+  <div class="dt">
+    <figure class="d1"><img src="img/azul-5.jpg" alt="Close do pingente dourado de sol e lua na calça azul céu" style="object-position:50% 45%"><figcaption><b>Pingente sol e lua</b>O detalhe dourado que assina cada peça</figcaption></figure>
+    <figure class="d2"><img src="img/fbow-1.jpg" alt="Barra da calça flare off-white com fenda lateral" style="object-position:30% 92%"><figcaption><b>Fenda na barra</b>O flare que alonga a silhueta</figcaption></figure>
+    <figure class="d3"><img src="img/auraow-4.jpg" alt="Costas do Macacão Aura off-white com alças assimétricas" style="object-position:50% 30%"><figcaption><b>Alças assimétricas</b>As costas do Macacão Aura</figcaption></figure>
+    <figure class="d4"><img src="img/canela-4.jpg" alt="Cós alto da calça canela" style="object-position:50% 85%"><figcaption><b>Cós que dobra</b>Alto ou baixo, você escolhe o caimento</figcaption></figure>
+  </div>
 </section>
 
 <section id="energy" class="band"><div class="wrap split">
@@ -160,15 +184,23 @@ dialog::backdrop{background:rgba(30,22,16,.55)}
 </div></section>
 
 <section class="wrap">
-  <h2>Do treino ao resto do dia</h2>
-  <p class="lead">Nossas musas usando Analu Vibes.</p>
+  <h2>Por aí, de Analu Vibes</h2>
+  <p class="lead">Do terraço com vista para a Pedra da Gávea à academia: a coleção na rotina real.</p>
   <div class="looks">
     <img src="img/azul-2.jpg" alt="Flare Boss azul céu com vista para o mar">
     <img src="img/canela-1.jpg" alt="Flare Boss canela no terraço com a Pedra da Gávea ao fundo">
     <img src="img/endo-4.jpg" alt="Conjunto Short Endorfina cinza na escada">
     <img src="img/cherry-1.jpg" alt="Flare Boss cherry">
     <img src="img/aurap-2.jpg" alt="Macacão Aura preto">
-    <img src="img/enp-1.jpg" alt="Macaquinho Energy preto">
+  </div>
+</section>
+
+<section id="quem-somos" class="qs">
+  <div class="wrap qs-in">
+    <div class="qs-k">Quem</div>
+    <h2>Somos</h2>
+    <p>Nossa loja é um espaço dedicado a inspirar e empoderar mulheres, promovendo o cuidado com o bem-estar. Trabalhamos para oferecer peças que proporcionem conforto e estilo, ajudando cada cliente a sentir-se confiante e admirada ao se olhar no espelho. Nosso propósito é fazer com que as mulheres redescubram o prazer de amar seus próprios corpos, com roupas que realçam a beleza natural e acompanham suas jornadas de autocuidado e autoestima.</p>
+    <img src="img/logo.png" alt="Analu Vibes">
   </div>
 </section>
 </main>
@@ -225,7 +257,7 @@ const P=[
  {id:'energy',name:'Macaquinho Energy',price:'R$ 249,99',desc:'Feito pra corrida, pro treino e pra tudo o que vier depois.',
   colors:['Off-white','Preto'],colorImg:{'Off-white':'enow-1','Preto':'enp-2'},
   gal:{'Off-white':['enow-1','enow-2','enow-3','enow-4'],'Preto':['enp-2','enp-1','enp-4','enp-3']},
-  extra:[],cover:'enow-2',
+  extra:[],cover:'enow-1',
   feats:['Sem costura frontal: pode usar com calcinha, sem se preocupar em marcar','Frente com forro duplo e alta compressão','Recorte circular nas costas, que valoriza o glúteo e desenha as costas','Pensado para todos os esportes e momentos']},
  {id:'endorfina',name:'Conjunto Short Endorfina',price:'R$ 229,90',desc:'A sensação depois do treino, em forma de conjunto.',
   colors:['Cinza','Preto'],colorImg:{'Cinza':'endo-1','Preto':'endop-2'},
@@ -237,7 +269,6 @@ const img=n=>'img/'+n+'.jpg';
 const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 ['headWa','heroWa','footWa','fabWa'].forEach(id=>{document.getElementById(id).href=waLink('Olá, Analu! Vim pelo site e quero conhecer a Coleção Aura ✨')});
-document.getElementById('cats').innerHTML=P.map(p=>`<button class="cat" data-open="${p.id}"><img src="${img(p.cover)}" alt=""><span>${esc(p.name)}</span></button>`).join('');
 const state={};
 document.getElementById('grid').innerHTML=P.map(p=>{state[p.id]=p.colors[0];return `<article class="prod">
   <div class="ph" data-open="${p.id}"><img id="ph-${p.id}" src="${img(p.colorImg[p.colors[0]]||p.cover)}" alt="${esc(p.name)}"></div>
