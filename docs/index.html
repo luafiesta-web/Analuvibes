@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Analu Vibes · Coleção Aura. Moda fitness do treino ao resto do dia. Enviamos para todo Brasil.">
+<meta property="og:title" content="Analu Vibes · Coleção Aura">
+<meta property="og:description" content="Moda fitness do treino ao resto do dia. Enviamos para todo Brasil.">
+<meta property="og:image" content="img/azul-3.jpg">
+<link rel="icon" href="img/logo.png">
+<title>Analu Vibes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: vitrine de marca premium
+   IDEA a vitrine de uma boutique fitness: luz natural, off-white e dourado
+   PICTURE foto grande do Flare Boss Cherry no barco
+   COLOUR off-white #f6f2ec, tinta #1e1a16, dourado #b8903a, rodapé café #2a1f19
+   TYPE Cinzel (títulos) + Montserrat (texto)
+   LAYOUT capa com foto à direita e texto à esquerda; no celular, foto em cima */
+:root{color-scheme:light;--bg:#f6f2ec;--card:#fffdf9;--ink:#1e1a16;--soft:#6b5f53;--gold:#b8903a;--gold2:#8f6b1f;--line:#e6ddd0;--cafe:#2a1f19}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.bar{background:var(--cafe);color:#efe3cf;font-size:13px;text-align:center;padding:8px 16px;letter-spacing:.04em}
+header{position:sticky;top:0;z-index:20;background:rgba(246,242,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+header img{height:46px;width:auto}
+nav{display:flex;gap:22px;font-size:14px}
+nav a{text-decoration:none;color:var(--soft)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;font:600 14px Montserrat,sans-serif;letter-spacing:.06em;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.gold{background:var(--gold);border-color:var(--gold)}
+.btn:hover{filter:brightness(1.08)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(28px,5vw,72px)}
+.hero h1{font:600 clamp(40px,5.4vw,68px)/1.05 Cinzel,serif;margin:0 0 18px;letter-spacing:-.01em}
+.hero h1 em{font-family:Montserrat;font-style:italic;font-weight:300;color:var(--gold2)}
+.hero p{font-size:18px;color:var(--soft);max-width:30em;margin:0 0 28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero figure{margin:0;position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -30px rgba(42,31,25,.45)}
+.hero figure img{width:100%;height:100%;object-fit:cover}
+.hero figcaption{position:absolute;left:18px;bottom:18px;background:rgba(255,253,249,.92);border-radius:999px;padding:8px 16px;font-size:13px}
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-block:8px 40px}
+.trust div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.trust b{display:block;font:600 15px Montserrat;margin-bottom:2px}
+.trust span{font-size:14px;color:var(--soft)}
+h2{font:600 clamp(28px,3.2vw,40px)/1.1 Cinzel,serif;margin:0 0 8px}
+.lead{color:var(--soft);margin:0 0 28px}
+section{padding-block:clamp(36px,5vw,72px)}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.cat{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;cursor:pointer;border:0;padding:0;background:#ddd;text-align:left}
+.cat img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cat:hover img{transform:scale(1.04)}
+.cat span{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 18px;background:linear-gradient(transparent,rgba(30,22,16,.72));color:#fff;font:600 19px Cinzel,serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.prod .ph{aspect-ratio:4/5;background:#efe9e0;overflow:hidden;cursor:pointer}
+.prod .ph img{width:100%;height:100%;object-fit:cover}
+.prod .in{padding:16px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.prod h3{font:600 18px Cinzel,serif;margin:0}
+.prod .desc{font-size:14px;color:var(--soft);margin:0}
+.price{font-weight:600}
+.sw{display:flex;gap:8px;flex-wrap:wrap}
+.sw button{width:26px;height:26px;border-radius:50%;border:2px solid #fff;outline:1px solid var(--line);cursor:pointer;padding:0}
+.sw button[aria-pressed=true]{outline:2px solid var(--ink)}
+.prod .btn{margin-top:auto}
+.tag{font-size:12px;color:var(--gold2);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split img{border-radius:26px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.feats{display:grid;gap:14px;margin:22px 0 28px;padding:0;list-style:none}
+.feats li{padding-left:22px;position:relative}
+.feats li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;background:var(--gold)}
+.band{background:var(--cafe);color:#efe3cf}
+.band h2{color:#fff}
+.band .lead{color:#cbb99f}
+.looks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.looks img{border-radius:18px;aspect-ratio:3/4;object-fit:cover;width:100%}
+footer{background:#1d1511;color:#cbb99f;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px;padding-block:44px}
+footer img{height:54px;width:auto;margin-bottom:12px}
+footer b{display:block;color:#fff;font:600 15px Cinzel,serif;margin-bottom:8px}
+footer a{display:block;text-decoration:none;margin-bottom:6px}
+.note{font-size:12px;color:#9c8b75;border-top:1px solid #3a2c22;padding-block:16px;text-align:center}
+dialog{border:0;border-radius:26px;padding:0;max-width:min(940px,94vw);width:100%;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(30,22,16,.55)}
+.dlg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.dlg .main{aspect-ratio:4/5;background:#efe9e0}
+.dlg .main img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:8px;padding:10px;overflow-x:auto}
+.thumbs img{width:58px;height:72px;object-fit:cover;border-radius:10px;cursor:pointer;border:2px solid transparent}
+.thumbs img.on{border-color:var(--ink)}
+.dlg .info{padding:28px;display:flex;flex-direction:column;gap:14px}
+.dlg h3{font:600 28px/1.1 Cinzel,serif;margin:0}
+.close{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,253,249,.9);font-size:22px;cursor:pointer}
+.wa{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#1f9d55;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+@media(max-width:900px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.trust{grid-template-columns:repeat(2,minmax(0,1fr))}nav{display:none}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.prod .in{padding:12px}.prod .desc{display:none}.prod h3{font-size:15px}.prod .btn{padding:0 10px;font-size:12px}.hero,.split,.dlg{grid-template-columns:minmax(0,1fr)}.hero figure{order:-1}.looks{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>[hidden]{display:none!important}</style>
+</head>
+<body>
+
+
+<div class="bar">Frete grátis para clientes Analu Vibes até domingo · Enviamos para todo Brasil</div>
+<header><div class="wrap">
+  <a href="#topo" aria-label="Analu Vibes, início"><img src="img/logo.png" alt="Analu Vibes"></a>
+  <nav><a href="#colecao">Coleção Aura</a><a href="#produtos">Produtos</a><a href="#energy">Macaquinho Energy</a><a href="#contato">Contato</a></nav>
+  <a class="btn ghost" id="headWa" target="_blank" rel="noopener">Comprar</a>
+</div></header>
+
+<main id="topo">
+<div class="wrap hero">
+  <div>
+    <div class="tag">Coleção Aura</div>
+    <h1>Dress in your <em>best vibe</em></h1>
+    <p>Moda fitness em poliamida tecnológica, pensada para ir do treino ao resto do dia. Conforto, compressão e um detalhe dourado que é só nosso.</p>
+    <div class="cta"><a class="btn" href="#produtos">Ver coleção</a><a class="btn ghost" id="heroWa" target="_blank" rel="noopener">Falar com a Analu</a></div>
+  </div>
+  <figure><img src="img/azul-3.jpg" alt="Modelo de perfil com o Flare Boss azul céu diante da janela com vista para o mar" style="object-position:50% 40%"><figcaption>Flare Boss · Azul céu</figcaption></figure>
+</div>
+
+<div class="wrap trust">
+  <div><b>Enviamos para todo Brasil</b><span>Pedido embalado com carinho</span></div>
+  <div><b>Poliamida tecnológica</b><span>Toque macio e secagem rápida</span></div>
+  <div><b>Tamanho único</b><span>Veste do 34 ao 42</span></div>
+  <div><b>Cupom ANALU5</b><span>Frete grátis ou 5% OFF na 1ª compra</span></div>
+</div>
+
+<section id="colecao" class="wrap">
+  <h2>Compre por peça</h2>
+  <p class="lead">Quatro modelos, várias cores, um jeito de vestir.</p>
+  <div class="cats" id="cats"></div>
+</section>
+
+<section id="produtos" class="wrap">
+  <h2>Coleção Aura</h2>
+  <p class="lead">Toque na peça para ver as fotos e escolher a cor.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="energy" class="band"><div class="wrap split">
+  <img src="img/enow-2.jpg" alt="Macaquinho Energy off-white visto de costas com o decote em círculo">
+  <div>
+    <div class="tag" style="color:#e3c66a">Destaque</div>
+    <h2>Macaquinho Energy</h2>
+    <p class="lead">Feito pra corrida, pro treino e pra tudo o que vier depois.</p>
+    <ul class="feats">
+      <li>Sem costura frontal: pode usar com calcinha, sem se preocupar em marcar</li>
+      <li>Frente com forro duplo e alta compressão</li>
+      <li>Recorte circular nas costas, que valoriza o glúteo e desenha as costas</li>
+      <li>Pensado para todos os esportes e momentos</li>
+    </ul>
+    <p style="font:600 22px Montserrat;color:#fff;margin:0 0 18px">R$ 249,99</p>
+    <button class="btn gold" data-open="energy">Ver cores</button>
+  </div>
+</div></section>
+
+<section class="wrap">
+  <h2>Do treino ao resto do dia</h2>
+  <p class="lead">Nossas musas usando Analu Vibes.</p>
+  <div class="looks">
+    <img src="img/azul-2.jpg" alt="Flare Boss azul céu com vista para o mar">
+    <img src="img/canela-1.jpg" alt="Flare Boss canela no terraço com a Pedra da Gávea ao fundo">
+    <img src="img/endo-4.jpg" alt="Conjunto Short Endorfina cinza na escada">
+    <img src="img/cherry-1.jpg" alt="Flare Boss cherry">
+    <img src="img/aurap-2.jpg" alt="Macacão Aura preto">
+    <img src="img/enp-1.jpg" alt="Macaquinho Energy preto">
+  </div>
+</section>
+</main>
+
+<footer id="contato">
+  <div class="wrap">
+    <div><img src="img/logo.png" alt="Analu Vibes"><p style="margin:0">Dress in your best vibe. Moda fitness feita para acompanhar você do treino ao resto do dia.</p></div>
+    <div><b>Atendimento</b><a id="footWa" target="_blank" rel="noopener">WhatsApp: (21) 97680-4548</a><a href="https://www.instagram.com/_analuvibes/" target="_blank" rel="noopener">Instagram: @_analuvibes</a></div>
+    <div><b>Coleção</b><a href="#produtos">Conjunto Flare Boss</a><a href="#produtos">Macacão Aura</a><a href="#energy">Macaquinho Energy</a><a href="#produtos">Conjunto Short Endorfina</a></div>
+  </div>
+  <div class="note">© Analu Vibes · Composição 90% poliamida, 10% elastano · Tamanho único 34 ao 42</div>
+</footer>
+
+<a class="wa" id="fabWa" target="_blank" rel="noopener" aria-label="Comprar pelo WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<dialog id="dlg"><div style="position:relative">
+  <button class="close" id="dlgClose" aria-label="Fechar">×</button>
+  <div class="dlg">
+    <div><div class="main"><img id="dImg" alt=""></div><div class="thumbs" id="dThumbs"></div></div>
+    <div class="info">
+      <div class="tag">Coleção Aura</div>
+      <h3 id="dName"></h3>
+      <div class="price" id="dPrice"></div>
+      <p class="desc" id="dDesc" style="margin:0;color:var(--soft)"></p>
+      <div><div style="font-size:14px;margin-bottom:8px">Cor: <b id="dColor"></b></div><div class="sw" id="dSw"></div></div>
+      <ul class="feats" id="dFeats" style="margin:4px 0"></ul>
+      <div style="font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:12px;display:grid;gap:4px">
+        <div><b style="color:var(--ink)">Composição:</b> 90% poliamida tecnológica exclusiva Analu Vibes, 10% elastano</div>
+        <div><b style="color:var(--ink)">Tamanho único:</b> veste do 34 ao 42</div>
+        <div><b style="color:var(--ink)">Cuidados:</b> lavar à mão com sabão neutro e secar à sombra. Dispensa amaciante e ferro de passar.</div>
+      </div>
+      <a class="btn" id="dBuy" target="_blank" rel="noopener">Comprar pelo WhatsApp</a>
+    </div>
+  </div>
+</div></dialog>
+
+<script>
+{
+const WA='5521976804548';
+const C={'Preto':'#1e1e20','Off-white':'#ece5d8','Canela':'#a0532f','Rosa':'#f0bcd3','Cherry':'#701a2c','Azul céu':'#8eb2e6','Cinza':'#b9bcc2'};
+const P=[
+ {id:'flare',name:'Conjunto Flare Boss',price:'R$ 289,99',desc:'Do treino ao almoço, sem trocar de roupa.',
+  colors:['Azul céu','Canela','Off-white','Preto','Rosa','Cherry'],
+  colorImg:{'Preto':'fbp-1','Off-white':'fbow-1','Canela':'canela-1','Rosa':'rosa-1','Cherry':'cherry-2','Azul céu':'azul-1'},
+  gal:{'Azul céu':['azul-1','azul-2','azul-3','azul-4','azul-5'],'Canela':['canela-1','canela-3','canela-4','canela-2','canela-5','canela-6'],
+   'Off-white':['fbow-1','fbow-2','fbow-3','fbow-5','fbow-4','fbow-6'],'Preto':['fbp-1','fbp-2','fbp-3','fbp-4'],'Rosa':['rosa-1','rosa-2'],'Cherry':['cherry-2','cherry-1','hero-cherry']},
+  extra:[],cover:'azul-1',
+  feats:['Calça flare de cintura alta com fenda na barra, que alonga a silhueta','Cós que pode ser dobrado','Bordado dourado com a logo da marca no cós','Top de alças finas com recorte que valoriza as costas']},
+ {id:'aura',name:'Macacão Aura',price:'R$ 279,99',desc:'A peça que dá nome à coleção. Comfy e estilo: do pilates à cafeteria e aos compromissos do dia a dia.',
+  colors:['Off-white','Preto'],colorImg:{'Preto':'aurap-1','Off-white':'auraow-2'},
+  gal:{'Off-white':['auraow-2','auraow-1','auraow-5','auraow-4','auraow-3'],'Preto':['aurap-1','aurap-2','aurap-3','aurap-4','aurap-5','aurap-6']},
+  extra:[],cover:'auraow-1',
+  feats:['Forro duplo na parte frontal, que comprime, marca a cintura e deixa a silhueta perfeita','Zero transparência','Costas com recorte e alças assimétricas','Modelagem flare, elegante dentro e fora da academia']},
+ {id:'energy',name:'Macaquinho Energy',price:'R$ 249,99',desc:'Feito pra corrida, pro treino e pra tudo o que vier depois.',
+  colors:['Off-white','Preto'],colorImg:{'Off-white':'enow-1','Preto':'enp-2'},
+  gal:{'Off-white':['enow-1','enow-2','enow-3','enow-4'],'Preto':['enp-2','enp-1','enp-4','enp-3']},
+  extra:[],cover:'enow-2',
+  feats:['Sem costura frontal: pode usar com calcinha, sem se preocupar em marcar','Frente com forro duplo e alta compressão','Recorte circular nas costas, que valoriza o glúteo e desenha as costas','Pensado para todos os esportes e momentos']},
+ {id:'endorfina',name:'Conjunto Short Endorfina',price:'R$ 229,90',desc:'A sensação depois do treino, em forma de conjunto.',
+  colors:['Cinza','Preto'],colorImg:{'Cinza':'endo-1','Preto':'endop-2'},
+  gal:{'Cinza':['endo-1','endo-2','endo-3','endo-4','endo-5'],'Preto':['endop-2','endop-3','endop-1']},
+  extra:[],cover:'endo-1',
+  feats:['Short sem costura frontal, somente a divisão atrás','Cós alto que dobra e vira cós baixo: você escolhe o caimento','Top transpassado com costas abertas e alças cruzadas']}
+];
+const img=n=>'img/'+n+'.jpg';
+const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+['headWa','heroWa','footWa','fabWa'].forEach(id=>{document.getElementById(id).href=waLink('Olá, Analu! Vim pelo site e quero conhecer a Coleção Aura ✨')});
+document.getElementById('cats').innerHTML=P.map(p=>`<button class="cat" data-open="${p.id}"><img src="${img(p.cover)}" alt=""><span>${esc(p.name)}</span></button>`).join('');
+const state={};
+document.getElementById('grid').innerHTML=P.map(p=>{state[p.id]=p.colors[0];return `<article class="prod">
+  <div class="ph" data-open="${p.id}"><img id="ph-${p.id}" src="${img(p.colorImg[p.colors[0]]||p.cover)}" alt="${esc(p.name)}"></div>
+  <div class="in"><h3>${esc(p.name)}</h3><p class="desc">${esc(p.desc)}</p>
+  <div class="price">${esc(p.price)}</div>
+  <div class="sw">${p.colors.map((c,i)=>`<button aria-label="${esc(c)}" title="${esc(c)}" aria-pressed="${i===0}" data-p="${p.id}" data-c="${esc(c)}" style="background:${C[c]}"></button>`).join('')}</div>
+  <button class="btn ghost" data-open="${p.id}">Ver detalhes</button></div></article>`}).join('');
+document.getElementById('grid').addEventListener('click',e=>{
+  const b=e.target.closest('.sw button'); if(!b)return;
+  const p=P.find(x=>x.id===b.dataset.p); state[p.id]=b.dataset.c;
+  b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const n=p.colorImg[b.dataset.c]; if(n)document.getElementById('ph-'+p.id).src=img(n);
+});
+const dlg=document.getElementById('dlg');
+function openP(id){
+  const p=P.find(x=>x.id===id); if(!p)return; let color=state[id]||p.colors[0];
+  const picsFor=c=>[...new Set([...((p.gal&&p.gal[c])||(p.colorImg[c]?[p.colorImg[c]]:[])),...p.extra])];
+  const renderThumbs=c=>{const ps=picsFor(c);document.getElementById('dThumbs').innerHTML=(ps.length?ps:[p.cover]).map(n=>`<img data-n="${n}" src="${img(n)}" alt="">`).join('')};
+  const show=n=>{document.getElementById('dImg').src=img(n);document.querySelectorAll('#dThumbs img').forEach(t=>t.classList.toggle('on',t.dataset.n===n))};
+  document.getElementById('dName').textContent=p.name;
+  document.getElementById('dDesc').textContent=p.desc;
+  document.getElementById('dPrice').textContent=p.price;
+  document.getElementById('dImg').alt=p.name;
+  document.getElementById('dFeats').innerHTML=p.feats.map(f=>`<li>${esc(f)}</li>`).join('');
+  const setColor=c=>{color=c;state[id]=c;document.getElementById('dColor').textContent=c;renderThumbs(c);
+    document.querySelectorAll('#dSw button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===c));
+    document.getElementById('dBuy').href=waLink(`Olá, Analu! Quero o ${p.name} na cor ${c}. Pode me passar valor e tamanhos? ✨`);
+    if(p.colorImg[c])show(p.colorImg[c]);};
+  document.getElementById('dSw').innerHTML=p.colors.map(c=>`<button aria-label="${esc(c)}" title="${esc(c)}" data-c="${esc(c)}" style="background:${C[c]}"></button>`).join('');
+  document.getElementById('dSw').onclick=e=>{const b=e.target.closest('button');if(b)setColor(b.dataset.c)};
+  document.getElementById('dThumbs').onclick=e=>{const t=e.target.closest('img');if(t)show(t.dataset.n)};
+  show(p.colorImg[color]||p.cover); setColor(color);
+  dlg.showModal();
+}
+document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();openP(o.dataset.open)}});
+document.getElementById('dlgClose').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+}
+</script>
+
+</body>
+</html>
